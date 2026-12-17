@@ -1,0 +1,5 @@
+
+Artificial Intelligence is an important field of computer science.
+Machine Learning helps computers analyze data and discover patterns.
+Algorithms are used to solve problems and improve performance.
+String matching is an important application in computer science.

@@ -1,0 +1,17 @@
+Language,Representation,Algorithm,Position,Comparisons,Median_us,Minimum_us,Maximum_us
+Arabic,Bytes,Naive,2,14,0.0226,0.0198,0.0241
+Arabic,Bytes,KMP,2,14,0.1641,0.1401,0.2205
+Arabic,Bytes,BMH,2,13,0.9340,0.7333,1.0424
+Arabic,Bytes,std::search,2,NA,0.0120,0.0120,0.0144
+Arabic,Unicode,Naive,2,8,0.0097,0.0097,0.0144
+Arabic,Unicode,KMP,2,8,0.1232,0.0963,0.1594
+Arabic,Unicode,BMH,2,7,0.5342,0.4758,0.6171
+Arabic,Unicode,std::search,2,NA,0.0102,0.0083,0.0116
+English,Bytes,Naive,70,77,0.1275,0.1245,0.1504
+English,Bytes,KMP,70,77,0.2287,0.2183,0.2809
+English,Bytes,BMH,70,19,0.8592,0.8171,1.1431
+English,Bytes,std::search,70,NA,0.0371,0.0345,0.0411
+English,Unicode,Naive,70,77,0.1716,0.1281,0.2114
+English,Unicode,KMP,70,77,0.2407,0.2177,0.3409
+English,Unicode,BMH,70,19,1.0296,0.8546,1.0721
+English,Unicode,std::search,70,NA,0.0364,0.0304,0.0573
